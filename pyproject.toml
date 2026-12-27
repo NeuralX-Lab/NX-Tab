@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nx-tab"
+version = "0.1.0"
+description = "Neural-X Lab NX-Tab for tabular classification and regression"
+readme = "README.md"
+license = "LicenseRef-NX-Tab-NC-1.0"
+license-files = ["LICENSE", "NOTICE", "licenses/*.txt"]
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface_hub",
+    "torch>=2.7",
+    "structured-data-models @ git+https://github.com/NVIDIA/structured-data-models.git@98f61289c7a4e1bce3b33771223ac2e123b63f19",
+]
+
+[project.urls]
+Repository = "https://github.com/NeuralX-Lab/NX-Tab"
+
+[tool.setuptools.packages.find]
+where = ["src"]

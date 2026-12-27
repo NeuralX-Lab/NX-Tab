@@ -1,0 +1,19 @@
+NX-Tab
+Neural-X Lab
+Institute of AI for Industries, Chinese Academy of Sciences
+
+The cell encoder in src/nx_tab/_groups.py adapts NVIDIA Structured Data
+Models' Kumo and TabFM cell embeddings. NX-Tab modifies feature grouping,
+feature gathering, caching and row attention.
+
+NVIDIA Structured Data Models
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+https://github.com/NVIDIA/structured-data-models
+See licenses/NVIDIA-SDM.txt.
+
+TabFM
+Copyright 2026 Google LLC
+https://github.com/google-research/tabfm
+See licenses/TabFM.txt.
+
+The distributed NX-Tab checkpoints are independently pretrained.

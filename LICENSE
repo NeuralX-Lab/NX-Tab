@@ -1,0 +1,54 @@
+NX-Tab Non-Commercial Research and Education License
+Version 1.0
+
+NX-Tab
+Neural-X Lab
+Institute of AI for Industries, Chinese Academy of Sciences
+
+1. Scope
+
+This license applies to the original NX-Tab source code and documentation
+in this distribution and to the two NX-Tab checkpoints identified by
+SHA256SUMS (classifier.pt and regressor.pt). Each rights holder grants
+permission only for material that holder has authority to license.
+
+2. Research and education
+
+You may use, run, copy, modify and redistribute the covered material
+worldwide without charge solely for non-commercial research or education.
+These purposes include teaching, independent benchmarking, replication
+and evaluation. You may publish research findings and benchmark results.
+You may provide predictions and scores to benchmark operators for
+verification, hosting and leaderboard reporting.
+
+3. Commercial use
+
+Commercial use of the original or modified material requires prior
+written permission from the relevant rights holders. This includes
+developing, evaluating or operating a commercial product, conducting
+internal business operations, providing paid consulting or hosted
+services, and selling or licensing the material for a fee. The purpose
+of the use determines whether it is commercial, even when end users
+pay no fee.
+
+4. Redistribution
+
+Include this license and preserve the relevant attribution and copyright
+notices. Credit Neural-X Lab's NX-Tab, identify modified files and describe
+your changes. Distribute the covered portions only for the purposes in
+Section 2 unless you have the permission required by Section 3.
+
+5. Independent rights
+
+Third-party materials, including portions incorporated into source files,
+retain their own terms. See NOTICE, licenses/ and file headers. This
+license does not restrict rights you have independently under other
+licenses, applicable law or platform terms. The separate adapter
+contributed to TabArena is outside the scope of this license.
+
+6. Reserved rights and warranty
+
+All other rights are reserved. This license gives no permission to imply
+endorsement by the authors or their institutions. The materials are
+provided as is, without warranties. To the extent permitted by law, the
+rights holders disclaim liability for losses arising from their use.
